@@ -13,9 +13,9 @@ services:
       - key: EXT_PATH
         value: "1"
       - key: TEXT_MODEL
-        value: "gemini-3.6-flash"
+        value: "gemini-2.5-flash"
       - key: TTS_MODEL
-        value: "gemini-3.8-flash-tts"
+        value: "gemini-2.5-flash"
       - key: EXTENSIONS
         value: "[{\"p\":\"1\",\"m\":\"2\",\"g\":\"הקליטו את שאלתכם ובסיום הקישו סולמית\",\"x\":\"אתה מומחה ומפגין ידע בשלל תחומים\"}]"
       - key: MAX_WORDS
